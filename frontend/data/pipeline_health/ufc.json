@@ -1,19 +1,19 @@
 {
   "counts": {
-    "detailed_selected_bets": 8,
-    "edge_fights": 8,
-    "feature_fights": 8,
+    "detailed_selected_bets": 7,
+    "edge_fights": 7,
+    "feature_fights": 7,
     "graded_bets": 0,
-    "prediction_fights": 8,
-    "selected_bets": 2,
-    "sportsbook_fights": 8,
+    "prediction_fights": 7,
+    "selected_bets": 1,
+    "sportsbook_fights": 7,
     "time_prefixed_names": 0,
     "unmapped_names": 38,
     "unmatched_bets": 10
   },
   "fatal_errors": [],
-  "game_date_new_york": "2026_11_30",
-  "generated_at_utc": "2026-11-30T12:19:00.233892+00:00",
+  "game_date_new_york": "2026_12_01",
+  "generated_at_utc": "2026-12-01T11:39:22.201125+00:00",
   "paths": {
     "edges": "docs/win/mma/ufc/02_edges/2026_12_05_ufc_edges.csv",
     "features": "docs/win/mma/ufc/01_feature_engineering/2026_12_05_ufc_features.csv",
@@ -98,8 +98,8 @@
     "name": "UFC Pipeline",
     "ref_name": "main",
     "run_attempt": "1",
-    "run_id": "46417302671",
-    "sha": "1d57e02ccc303d9bd350b8452f3f6244b86b122a",
+    "run_id": "46638399471",
+    "sha": "ffc16818ef9a11fdd25b064ca93e8290eaa4bba5",
     "status": "success"
   }
 }
