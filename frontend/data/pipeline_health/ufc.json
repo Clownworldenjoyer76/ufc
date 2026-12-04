@@ -13,15 +13,15 @@
   },
   "fatal_errors": [],
   "game_date_new_york": "2026_12_04",
-  "generated_at_utc": "2026-12-04T08:01:41.009507+00:00",
+  "generated_at_utc": "2026-12-04T10:50:00.987189+00:00",
   "paths": {
-    "edges": "docs\\win\\mma\\ufc\\02_edges\\2026_12_05_ufc_edges.csv",
-    "features": "docs\\win\\mma\\ufc\\01_feature_engineering\\2026_12_05_ufc_features.csv",
-    "graded": "docs\\win\\mma\\ufc\\04_final\\graded\\2026_12_05_ufc_graded.csv",
-    "predictions": "docs\\win\\mma\\ufc\\00_intake\\predictions\\2026_12_05_ufc_predictions.csv",
-    "selected": "docs\\win\\mma\\ufc\\03_select\\2026_12_05_ufc_select.csv",
-    "selected_detailed": "docs\\win\\mma\\ufc\\03_select\\detailed\\2026_12_05_ufc_select_detailed.csv",
-    "sportsbook": "docs\\win\\mma\\ufc\\00_intake\\sportsbook\\2026_12_05_ufc_odds.csv"
+    "edges": "docs/win/mma/ufc/02_edges/2026_12_05_ufc_edges.csv",
+    "features": "docs/win/mma/ufc/01_feature_engineering/2026_12_05_ufc_features.csv",
+    "graded": "docs/win/mma/ufc/04_final/graded/2026_12_05_ufc_graded.csv",
+    "predictions": "docs/win/mma/ufc/00_intake/predictions/2026_12_05_ufc_predictions.csv",
+    "selected": "docs/win/mma/ufc/03_select/2026_12_05_ufc_select.csv",
+    "selected_detailed": "docs/win/mma/ufc/03_select/detailed/2026_12_05_ufc_select_detailed.csv",
+    "sportsbook": "docs/win/mma/ufc/00_intake/sportsbook/2026_12_05_ufc_odds.csv"
   },
   "report_date": "2026_12_05",
   "schema_version": 1,
@@ -30,76 +30,76 @@
     {
       "exists": true,
       "matched_files": [
-        "docs\\win\\mma\\ufc\\00_intake\\sportsbook\\2026_12_05_ufc_odds.csv"
+        "docs/win/mma/ufc/00_intake/sportsbook/2026_12_05_ufc_odds.csv"
       ],
       "name": "Sportsbook",
-      "path": "docs\\win\\mma\\ufc\\00_intake\\sportsbook\\2026_12_05_ufc_odds.csv",
+      "path": "docs/win/mma/ufc/00_intake/sportsbook/2026_12_05_ufc_odds.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs\\win\\mma\\ufc\\00_intake\\predictions\\2026_12_05_ufc_predictions.csv"
+        "docs/win/mma/ufc/00_intake/predictions/2026_12_05_ufc_predictions.csv"
       ],
       "name": "Predictions",
-      "path": "docs\\win\\mma\\ufc\\00_intake\\predictions\\2026_12_05_ufc_predictions.csv",
+      "path": "docs/win/mma/ufc/00_intake/predictions/2026_12_05_ufc_predictions.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs\\win\\mma\\ufc\\01_feature_engineering\\2026_12_05_ufc_features.csv"
+        "docs/win/mma/ufc/01_feature_engineering/2026_12_05_ufc_features.csv"
       ],
       "name": "Features",
-      "path": "docs\\win\\mma\\ufc\\01_feature_engineering\\2026_12_05_ufc_features.csv",
+      "path": "docs/win/mma/ufc/01_feature_engineering/2026_12_05_ufc_features.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs\\win\\mma\\ufc\\02_edges\\2026_12_05_ufc_edges.csv"
+        "docs/win/mma/ufc/02_edges/2026_12_05_ufc_edges.csv"
       ],
       "name": "Edges",
-      "path": "docs\\win\\mma\\ufc\\02_edges\\2026_12_05_ufc_edges.csv",
+      "path": "docs/win/mma/ufc/02_edges/2026_12_05_ufc_edges.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs\\win\\mma\\ufc\\03_select\\2026_12_05_ufc_select.csv"
+        "docs/win/mma/ufc/03_select/2026_12_05_ufc_select.csv"
       ],
       "name": "Select",
-      "path": "docs\\win\\mma\\ufc\\03_select\\2026_12_05_ufc_select.csv",
+      "path": "docs/win/mma/ufc/03_select/2026_12_05_ufc_select.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs\\win\\mma\\ufc\\03_select\\detailed\\2026_12_05_ufc_select_detailed.csv"
+        "docs/win/mma/ufc/03_select/detailed/2026_12_05_ufc_select_detailed.csv"
       ],
       "name": "Detailed Select",
-      "path": "docs\\win\\mma\\ufc\\03_select\\detailed\\2026_12_05_ufc_select_detailed.csv",
+      "path": "docs/win/mma/ufc/03_select/detailed/2026_12_05_ufc_select_detailed.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": false,
       "matched_files": [],
       "name": "Graded",
-      "path": "docs\\win\\mma\\ufc\\04_final\\graded\\2026_12_05_ufc_graded.csv",
+      "path": "docs/win/mma/ufc/04_final/graded/2026_12_05_ufc_graded.csv",
       "status": "STATUS: NO OUTPUT"
     }
   ],
   "status": "warning",
   "warnings": [
-    "UFC: 10 bet(s) could not be graded (see docs\\win\\mma\\ufc\\errors\\unmatched_bets.txt)",
-    "UFC: 38 unmapped fighter name(s) (see docs\\win\\mma\\ufc\\mappings\\no_map_fighter_name.csv)"
+    "UFC: 10 bet(s) could not be graded (see docs/win/mma/ufc/errors/unmatched_bets.txt)",
+    "UFC: 38 unmapped fighter name(s) (see docs/win/mma/ufc/mappings/no_map_fighter_name.csv)"
   ],
   "workflow": {
     "name": "UFC Pipeline",
-    "ref_name": "",
-    "run_attempt": "",
-    "run_id": "",
-    "sha": "",
+    "ref_name": "main",
+    "run_attempt": "1",
+    "run_id": "47319474888",
+    "sha": "eecb3e7eb83739417c09c2bde1352275f6c970e5",
     "status": "success"
   }
 }
