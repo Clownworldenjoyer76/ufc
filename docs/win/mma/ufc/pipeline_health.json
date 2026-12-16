@@ -13,7 +13,7 @@
   },
   "fatal_errors": [],
   "game_date_new_york": "2026_12_16",
-  "generated_at_utc": "2026-12-16T08:04:04.514458+00:00",
+  "generated_at_utc": "2026-12-16T18:02:01.068693+00:00",
   "paths": {
     "edges": "docs\\win\\mma\\ufc\\02_edges\\2026_12_05_ufc_edges.csv",
     "features": "docs\\win\\mma\\ufc\\01_feature_engineering\\2026_12_05_ufc_features.csv",
