@@ -1,5 +1,5 @@
 league,market_type,bucket_dimension,bucket,bets,wins,losses,pushes,total,win_pct,units_flat,roi_flat,avg_implied_prob,avg_model_prob,avg_dratings_prob,avg_odds_american
-ufc,moneyline,dratings_prob,0.40 to 0.50,253,191,58,4,253,0.7671,163.6359,0.6468,0.4787,0.8187,0.4557,+18
+ufc,moneyline,dratings_prob,0.40 to 0.50,255,193,58,4,255,0.7689,165.8609,0.6504,0.4788,0.8187,0.4557,+18
 ufc,moneyline,dratings_prob,0.50 to 0.60,406,341,61,4,406,0.8483,199.9440,0.4925,0.5651,0.8293,0.5514,-110
 ufc,moneyline,dratings_prob,0.60 to 0.70,217,173,43,1,217,0.8009,68.0027,0.3134,0.6019,0.8428,0.6370,-153
 ufc,moneyline,dratings_prob,0.70 to 0.80,35,33,1,1,35,0.9706,19.2150,0.5490,0.6190,0.8654,0.7252,-167
