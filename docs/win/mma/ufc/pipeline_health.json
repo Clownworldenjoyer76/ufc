@@ -8,12 +8,12 @@
     "selected_bets": 2,
     "sportsbook_fights": 12,
     "time_prefixed_names": 0,
-    "unmapped_names": 42,
+    "unmapped_names": 0,
     "unmatched_bets": 10
   },
   "fatal_errors": [],
   "game_date_new_york": "2026_12_16",
-  "generated_at_utc": "2026-12-16T22:09:18.227110+00:00",
+  "generated_at_utc": "2026-12-16T22:22:41.430941+00:00",
   "paths": {
     "edges": "docs/win/mma/ufc/02_edges/2026_12_12_ufc_edges.csv",
     "features": "docs/win/mma/ufc/01_feature_engineering/2026_12_12_ufc_features.csv",
@@ -93,15 +93,14 @@
   ],
   "status": "warning",
   "warnings": [
-    "UFC: 10 bet(s) could not be graded (see docs/win/mma/ufc/errors/unmatched_bets.txt)",
-    "UFC: 42 unmapped fighter name(s) (see docs/win/mma/ufc/mappings/no_map_fighter_name.csv)"
+    "UFC: 10 bet(s) could not be graded (see docs/win/mma/ufc/errors/unmatched_bets.txt)"
   ],
   "workflow": {
     "name": "UFC Pipeline",
     "ref_name": "main",
     "run_attempt": "1",
-    "run_id": "49917160762",
-    "sha": "45aa3ece6890f814dd6aa2e65a2d435b0bf1466a",
+    "run_id": "49919771846",
+    "sha": "d305d64890a1cd792dc4c0b506bd9218d26823c0",
     "status": "success"
   }
 }

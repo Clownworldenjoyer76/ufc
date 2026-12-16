@@ -1,8 +1,7 @@
-=== UFC PIPELINE HEALTH 2026-12-16T22:09:18.227110+00:00 ===
+=== UFC PIPELINE HEALTH 2026-12-16T22:22:41.430941+00:00 ===
 status=warning
 workflow_status=success
 report_date=2026_12_12
 fatal_errors=0
-warnings=2
+warnings=1
 WARNING: UFC: 10 bet(s) could not be graded (see docs/win/mma/ufc/errors/unmatched_bets.txt)
-WARNING: UFC: 42 unmapped fighter name(s) (see docs/win/mma/ufc/mappings/no_map_fighter_name.csv)
