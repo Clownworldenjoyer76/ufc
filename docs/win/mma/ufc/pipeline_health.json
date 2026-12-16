@@ -3,7 +3,7 @@
     "detailed_selected_bets": 12,
     "edge_fights": 12,
     "feature_fights": 12,
-    "graded_bets": 0,
+    "graded_bets": 2,
     "prediction_fights": 12,
     "selected_bets": 2,
     "sportsbook_fights": 12,
@@ -13,7 +13,7 @@
   },
   "fatal_errors": [],
   "game_date_new_york": "2026_12_16",
-  "generated_at_utc": "2026-12-16T22:00:47.868254+00:00",
+  "generated_at_utc": "2026-12-16T22:09:18.227110+00:00",
   "paths": {
     "edges": "docs/win/mma/ufc/02_edges/2026_12_12_ufc_edges.csv",
     "features": "docs/win/mma/ufc/01_feature_engineering/2026_12_12_ufc_features.csv",
@@ -82,11 +82,13 @@
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
-      "exists": false,
-      "matched_files": [],
+      "exists": true,
+      "matched_files": [
+        "docs/win/mma/ufc/04_final/graded/2026_12_12_ufc_graded.csv"
+      ],
       "name": "Graded",
       "path": "docs/win/mma/ufc/04_final/graded/2026_12_12_ufc_graded.csv",
-      "status": "STATUS: NO OUTPUT"
+      "status": "STATUS: OUTPUT PRESENT"
     }
   ],
   "status": "warning",
@@ -98,8 +100,8 @@
     "name": "UFC Pipeline",
     "ref_name": "main",
     "run_attempt": "1",
-    "run_id": "49915459917",
-    "sha": "790d9d8338ea935d3d77abbf6b5250e0f95470ea",
+    "run_id": "49917160762",
+    "sha": "45aa3ece6890f814dd6aa2e65a2d435b0bf1466a",
     "status": "success"
   }
 }
