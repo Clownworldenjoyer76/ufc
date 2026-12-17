@@ -12,8 +12,8 @@
     "unmatched_bets": 10
   },
   "fatal_errors": [],
-  "game_date_new_york": "2026_12_16",
-  "generated_at_utc": "2026-12-16T22:22:41.430941+00:00",
+  "game_date_new_york": "2026_12_17",
+  "generated_at_utc": "2026-12-17T15:00:43.132286+00:00",
   "paths": {
     "edges": "docs/win/mma/ufc/02_edges/2026_12_12_ufc_edges.csv",
     "features": "docs/win/mma/ufc/01_feature_engineering/2026_12_12_ufc_features.csv",
@@ -99,8 +99,8 @@
     "name": "UFC Pipeline",
     "ref_name": "main",
     "run_attempt": "1",
-    "run_id": "49919771846",
-    "sha": "d305d64890a1cd792dc4c0b506bd9218d26823c0",
+    "run_id": "50082501936",
+    "sha": "f2f3f3f79f99dc3a7d2010720ee64d8e4c96b9d8",
     "status": "success"
   }
 }
