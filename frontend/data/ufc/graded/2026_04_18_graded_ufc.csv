@@ -1,0 +1,2 @@
+match_date,fighter_1,fighter_2,moneyline_f1,moneyline_f2,implied_prob_f1,implied_prob_f2,model_prob_f1,model_prob_f2,dratings_prob_f1,dratings_prob_f2,edge_f1,edge_f2,ev_f1,ev_f2,kelly_f1,kelly_f2,bet,result_fighter_1,result_fighter_2,match_result
+2026_04_18,Tanner Boser,Gokhan Saricam,+130,-140,0.427,0.573,0.2642,0.7358,0.372,0.628,-0.1628,0.1628,-0.3923,0.2614,0,0.0915,fighter_2,Loss,Win,Win

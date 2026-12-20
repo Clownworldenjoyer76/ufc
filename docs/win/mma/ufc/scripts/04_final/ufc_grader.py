@@ -14,6 +14,8 @@ Output:
 Rules:
     - Iterate over detailed files. For each date, look for the matching manual
       results file. If the results file is missing, skip the date.
+    - Apply verified_results.csv by event and unordered pair. Exclude cancelled
+      bouts from performance and reject conflicts with supplied results.
     - Exclude rows where bet == 'no_bet'.
     - Match each bet's fight pair to the results file by frozenset of
       normalized fighter names. If no match, skip the row with a printed
@@ -90,6 +92,19 @@ OUTPUT_FIELDS = [
 ]
 
 
+verified = {}
+with (RESULTS_DIR / "verified_results.csv").open(encoding="utf-8-sig", newline="") as source:
+    for record in csv.DictReader(source):
+        names = tuple(normalize_name(record[f"fighter_{i}"]) for i in (1, 2))
+        outcomes = tuple(record[f"result_fighter_{i}"] for i in (1, 2))
+        identity = (record["match_date"], frozenset(names))
+        if (identity in verified or len(identity[1]) != 2 or not all(names)
+                or outcomes not in {("Win", "Loss"), ("Loss", "Win"),
+                                    ("Draw", "Draw"), ("Cancelled", "Cancelled")}):
+            raise ValueError(f"Invalid verified result: {record}")
+        verified[identity] = dict(zip(names, outcomes))
+
+
 # --- Process each detailed file ---
 detailed_files = sorted(DETAILED_DIR.glob("*_ufc_select_detailed.csv"))
 
@@ -147,6 +162,23 @@ for det_file in detailed_files:
 
         key = frozenset((det_f1_norm, det_f2_norm))
         result = results_idx.get(key)
+        confirmed = verified.get((date_str, key))
+        if confirmed:
+            if result:
+                first = result["fighter_1_norm"]
+                second = next(name for name in key if name != first)
+                for side, name in enumerate((first, second), start=1):
+                    value = normalize_name(result[f"result_fighter_{side}"])
+                    if value and value != confirmed[name].lower():
+                        raise ValueError(f"Conflicting result for {date_str} {name}")
+            if confirmed[det_f1_norm] == "Cancelled":
+                print(f"VOID {date_str}: {det_f1_norm} vs {det_f2_norm}")
+                continue
+            result = {
+                "fighter_1_norm": det_f1_norm,
+                "result_fighter_1": confirmed[det_f1_norm],
+                "result_fighter_2": confirmed[det_f2_norm],
+            }
 
         if not result:
             print(
