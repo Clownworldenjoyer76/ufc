@@ -11,11 +11,9 @@
     "unmapped_names": 0,
     "unmatched_bets": 0
   },
-  "fatal_errors": [
-    "UFC workflow status is CANCELLED"
-  ],
+  "fatal_errors": [],
   "game_date_new_york": "2026_12_20",
-  "generated_at_utc": "2026-12-20T13:37:02.456355+00:00",
+  "generated_at_utc": "2026-12-20T13:39:22.535945+00:00",
   "paths": {
     "edges": "docs/win/mma/ufc/02_edges/2026_12_12_ufc_edges.csv",
     "features": "docs/win/mma/ufc/01_feature_engineering/2026_12_12_ufc_features.csv",
@@ -93,14 +91,14 @@
       "status": "STATUS: OUTPUT PRESENT"
     }
   ],
-  "status": "failed",
+  "status": "healthy",
   "warnings": [],
   "workflow": {
     "name": "UFC Pipeline",
     "ref_name": "main",
     "run_attempt": "1",
-    "run_id": "50632092928",
-    "sha": "f645735ded49bec7d85f2b492c719ba8f9dc5d91",
-    "status": "cancelled"
+    "run_id": "50632329323",
+    "sha": "b41dec185edadb0d1d3397ec3a7ab8601f86577a",
+    "status": "success"
   }
 }
