@@ -12,8 +12,8 @@
     "unmatched_bets": 0
   },
   "fatal_errors": [],
-  "game_date_new_york": "2027_01_01",
-  "generated_at_utc": "2027-01-01T09:29:55.270465+00:00",
+  "game_date_new_york": "2027_01_02",
+  "generated_at_utc": "2027-01-02T09:30:35.474588+00:00",
   "paths": {
     "edges": "docs\\win\\mma\\ufc\\02_edges\\2026_12_12_ufc_edges.csv",
     "features": "docs\\win\\mma\\ufc\\01_feature_engineering\\2026_12_12_ufc_features.csv",
